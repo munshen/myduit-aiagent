@@ -1,3 +1,5 @@
+# Create .gitignore file
+cat > .gitignore << EOF
 # Python
 __pycache__/
 *.py[cod]
@@ -57,3 +59,4 @@ logs/
 # Temporary files
 temp_*
 analysis_*.json
+EOF

@@ -1,0 +1,11 @@
+google-generativeai
+yfinance
+pandas
+numpy
+scikit-learn
+nltk
+faiss-cpu
+newspaper3k
+GoogleNews
+requests
+pdfplumber
