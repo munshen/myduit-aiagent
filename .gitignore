@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys and secrets
+*.key
+*.pem
+.env
+secrets.json
+config.json
+
+# Data files
+*.csv
+*.json
+*.pkl
+*.pickle
+vector_store/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp_*
+analysis_*.json
